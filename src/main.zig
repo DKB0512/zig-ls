@@ -212,7 +212,7 @@ fn readTarget(
     }
 
     return .{
-        .entries = try entries.toOwnedSlice(),
+        .entries = try entries.toOwnedSlice(allocator),
         .is_directory = true,
     };
 }
